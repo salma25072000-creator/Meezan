@@ -1,0 +1,622 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Variables */
+:root {
+    --primary-purple: #4e1a58;
+    --primary-yellow: #fdb913;
+    --text-dark: #333;
+    --text-grey: #666;
+    --bg-light: #f9f9f9;
+}
+
+/* Utility Classes */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.mt-4 {
+    margin-top: 1.5rem;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 0;
+    height: 80px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.logo-container {
+    padding: 0 20px;
+}
+
+.logo {
+    height: 80px;
+}
+
+.main-nav {
+    flex: 1;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links li {
+    position: relative;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li a {
+    padding: 0 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dark);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    border-right: 1px solid #eee;
+}
+
+.nav-links li.active a,
+.nav-links li:hover a {
+    background-color: var(--primary-yellow);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    margin-right: 20px;
+    background: #fff;
+    height: 40px;
+    width: 250px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    padding: 0 10px;
+    flex: 1;
+    font-size: 14px;
+}
+
+.search-bar button {
+    background: none;
+    border: none;
+    padding: 0 10px;
+    color: #999;
+    cursor: pointer;
+}
+
+.internet-banking-btn {
+    height: 80px;
+    background-color: var(--primary-purple);
+    display: flex;
+    align-items: center;
+}
+
+.internet-banking-btn a {
+    color: #fff;
+    padding: 0 30px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.internet-banking-btn strong {
+    color: var(--primary-yellow);
+    margin-right: 5px;
+}
+
+.internet-banking-btn i {
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../Images/HERO.jpeg');
+    /* Attempting to match dark bg */
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    padding-left: 10%;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    font-size: 24px;
+    font-weight: 300;
+}
+
+/* App Intro Section */
+.app-intro {
+    padding: 60px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.intro-text {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 50px;
+}
+
+.intro-text h2 {
+    color: var(--primary-purple);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.intro-text h3 {
+    color: var(--text-grey);
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.intro-text p {
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #555;
+    text-align: justify;
+}
+
+.intro-text h4 {
+    color: #333;
+    font-size: 16px;
+    margin: 25px 0 15px;
+    font-weight: 700;
+}
+
+.feature-list li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.feature-list li::before {
+    content: "•";
+    /* Simple bullet, can be replaced with icon if needed */
+    color: var(--text-dark);
+    font-weight: bold;
+    font-size: 20px;
+    margin-right: 10px;
+    line-height: 1;
+}
+
+.btn-register {
+    display: inline-block;
+    background-color: #eee;
+    color: var(--primary-purple);
+    padding: 12px 40px;
+    margin-top: 30px;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.btn-register:hover {
+    background-color: #ddd;
+}
+
+.app-downloads {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.app-downloads img {
+    height: 170px;
+    cursor: pointer;
+}
+
+.intro-image {
+    flex: 0 0 400px;
+    /* Fixed width for phone mockup column */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.phone-mockup img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* FAQs Section */
+.faqs-section {
+    padding-bottom: 60px;
+}
+
+.faqs-section h3 {
+    color: var(--primary-purple);
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #eee;
+}
+
+.accordion-header {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 15px 0;
+    font-size: 15px;
+    color: var(--primary-purple);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+}
+
+.accordion-header:hover {
+    color: var(--primary-yellow);
+}
+
+.accordion-content {
+    display: none;
+    /* Hidden by default */
+    padding-bottom: 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+.disclaimer {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #777;
+    line-height: 1.5;
+}
+
+.show-more {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--primary-purple);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* SMS Alert Section */
+.sms-alerts-section {
+    background-color: #f5f5f5;
+    padding: 50px 0 0;
+}
+
+.sms-content {
+    display: flex;
+    margin-bottom: 40px;
+}
+
+.sms-icon {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    width: 250px;
+    color: var(--primary-purple);
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.sms-icon i {
+    font-size: 36px;
+}
+
+.sms-lists {
+    display: flex;
+    flex: 1;
+    gap: 40px;
+    margin-top: 100px;
+}
+
+.sms-list-left ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #333;
+}
+
+.sms-list-right ul li {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+}
+
+.sms-list-right ul li::before {
+    content: "•";
+    margin-right: 10px;
+    color: #555;
+}
+
+.sms-subscription-banner {
+    background-color: var(--primary-yellow);
+    text-align: center;
+    padding: 20px;
+    width: 50%;
+    margin: 0 auto;
+    color: var(--primary-purple);
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.sms-subscription-banner h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Footer Action Bar */
+.footer-action-bar {
+    background-color: #8e2b88;
+    /* Slightly lighter purple/magenta from screenshot */
+    display: flex;
+    justify-content: center;
+}
+
+.action-item {
+    flex: 1;
+    padding: 25px;
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.action-item:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.action-item:last-child {
+    border-right: none;
+}
+
+.action-item i {
+    font-size: 20px;
+}
+
+/* Main Footer */
+.main-footer {
+    background-color: #fcfcfc;
+    padding: 50px 20px 20px;
+    font-size: 12px;
+    color: #333;
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.footer-col h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #222;
+    font-size: 13px;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.footer-col ul li:hover {
+    color: var(--primary-purple);
+    cursor: pointer;
+}
+
+.contact-col p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.social-icons {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.social-icons i {
+    width: 30px;
+    height: 30px;
+    background: #ccc;
+    /* Default grey */
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: transform 0.2s;
+}
+
+.social-icons i.fa-youtube {
+    background: #ff0000;
+}
+
+.social-icons i.fa-linkedin {
+    background: #0077b5;
+}
+
+.social-icons i.fa-twitter {
+    background: #333;
+}
+
+.social-icons i.fa-facebook-f {
+    background: #3b5998;
+}
+
+.social-icons i.fa-instagram {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.social-icons i:hover {
+    transform: translateY(-3px);
+}
+
+.agahi-logo {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.2;
+    color: #555;
+}
+
+.agahi-logo strong {
+    font-size: 18px;
+    color: #008080;
+    /* Teal color for Agahi */
+    letter-spacing: 2px;
+}
+
+.footer-bottom {
+    max-width: 1300px;
+    margin: 40px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    color: #777;
+}
+
+.bot-btn {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 500;
+    color: var(--primary-purple);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+    .footer-columns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        height: auto;
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    .nav-links {
+        display: none;
+        /* Hide nav links on mobile for simplicity, or revert to hamburger */
+    }
+
+    .search-bar {
+        display: none;
+    }
+
+    .internet-banking-btn {
+        width: 100%;
+        justify-content: center;
+        height: 50px;
+    }
+
+    .app-intro {
+        flex-direction: column-reverse;
+    }
+
+    .intro-image {
+        flex: auto;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .footer-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-action-bar {
+        flex-direction: column;
+    }
+
+    .action-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .sms-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sms-icon {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .sms-lists {
+        flex-direction: column;
+        gap: 20px;
+        text-align: left;
+    }
+}
